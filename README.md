@@ -13,4 +13,4 @@ npm install
 npm test
 ```
 
-(this project is fully vibecoded)
+(this project was made just for fun and is fully vibe-coded. I will most likely not be working on this any further)
