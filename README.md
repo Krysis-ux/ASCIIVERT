@@ -12,3 +12,5 @@ Runs in the browser (uses canvas).
 npm install
 npm test
 ```
+
+(this project is fully vibecoded)
